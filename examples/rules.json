@@ -1,0 +1,20 @@
+{
+  "default": {
+    "labels": ["needs-triage"],
+    "priority": "normal"
+  },
+  "rules": [
+    {
+      "name": "crash reports",
+      "match": ["crash", "traceback", "exception"],
+      "labels": ["bug", "needs-repro"],
+      "priority": "high"
+    },
+    {
+      "name": "documentation",
+      "match": ["docs", "readme", "documentation"],
+      "labels": ["documentation"],
+      "priority": "low"
+    }
+  ]
+}

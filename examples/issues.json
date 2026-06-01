@@ -1,0 +1,12 @@
+[
+  {
+    "number": 12,
+    "title": "Crash when importing config",
+    "body": "Traceback appears after the config file is missing."
+  },
+  {
+    "number": 13,
+    "title": "README example is outdated",
+    "body": "The documentation still shows the old command."
+  }
+]
